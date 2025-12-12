@@ -56,7 +56,3 @@ Esses conceitos tornam o código mais **modular**, **flexível** e **reutilizáv
 Os **arquivos `.BAT`** não são recomendados por questões de **segurança** e **portabilidade**. Em vez disso, use:
 - 💻 **PowerShell** (Windows) ou **Bash** (Linux/macOS).
 - 🔧 Ferramentas como **Ansible** ou **Docker** para automação.
-
----
-
-Esse README.md oferece uma visão geral dos principais conceitos estudados, de forma resumida e mais visual. Se precisar de mais ajustes, é só avisar! 😊
